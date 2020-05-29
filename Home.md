@@ -2,6 +2,8 @@ Welcome to the androidJetpackApps wiki!
 
 tools:text="toolsText" is used only for Android Studio layout preview, it not shows text when you run an app. It's perfect, when you don't want to set a text until you do some calculations, and only then set text programmatically by yourself in activity, also you want to see preview layout when you write code in Android Studio, how it will look like when you run an app.
 
+`xmlns:tools="http://schemas.android.com/tools"`
+
 Example:
 
 `               <TextView
